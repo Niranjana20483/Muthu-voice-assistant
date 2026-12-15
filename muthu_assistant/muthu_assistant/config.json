@@ -1,0 +1,22 @@
+{
+  "assistant": {
+    "name": "Muthu",
+    "wake_word": "muthu",
+    "language": "en-IN",
+    "voice_rate": 180,
+    "voice_volume": 1.0,
+    "voice_gender": "male"
+  },
+  "api_keys": {
+    "openweather": "YOUR_OPENWEATHER_API_KEY",
+    "newsapi": "YOUR_NEWSAPI_KEY",
+    "wolframalpha": "YOUR_WOLFRAMALPHA_APP_ID"
+  },
+  "settings": {
+    "timeout": 5,
+    "phrase_time_limit": 8,
+    "default_city": "Chennai",
+    "news_country": "in",
+    "news_max_articles": 5
+  }
+}
